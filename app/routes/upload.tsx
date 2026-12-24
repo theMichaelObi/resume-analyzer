@@ -1,9 +1,15 @@
 import { useState, type FormEvent } from 'react'
+import FileUploader from '~/components/FileUploader';
 import Navbar from '~/components/Navbar'
 
 const Upload = () => {
     const [isProcessing, setIsProcessing] = useState(false);
     const [statusText, setStatusText] = useState("");
+    const [file, setFile] = useState<File | null>(null);
+
+    const handleFileUplaod = (file: File | null) => {
+        setFile(file);
+    }
 
     const handleSubmit = (e: FormEvent<HTMLFormElement>) => {}
 
@@ -37,7 +43,7 @@ const Upload = () => {
                     </div>
                     <div className="form-div">
                         <label htmlFor="uplaoder">Upload Resume</label>
-                        <div className="">Uploader</div>
+                        <FileUploader onFileSelect={handleFileUplaod} />
                     </div>
 
                     <button type="submit" className="primary-button">Analyze Resume</button>
