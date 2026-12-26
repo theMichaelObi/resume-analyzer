@@ -11,7 +11,20 @@ const Upload = () => {
         setFile(file);
     }
 
-    const handleSubmit = (e: FormEvent<HTMLFormElement>) => {}
+    const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
+        e.preventDefault();
+        const form = e.currentTarget.closest("form");
+        if (!form) return;
+        const formData = new FormData(form);
+
+        const companyName = formData.get("company-name") as string;
+        const jobTitle = formData.get("job-title") as string;
+        const jobDescription = formData.get("job-description") as string;
+
+        console.log({
+            companyName, jobTitle, jobDescription, file
+        });
+    }
 
   return (
     <main className="bg-[url('/images/bg-main.svg')] bg-cover">
@@ -31,7 +44,7 @@ const Upload = () => {
                 <form id="upload-form" onSubmit={handleSubmit} className="flex flex-col gap-4 mt-8">
                     <div className="form-div">
                         <label htmlFor="company-name">Company Name</label>
-                        <input type="text" name="company-name"  placeholder="Companmy Name" id="company-name" />
+                        <input type="text" name="company-name"  placeholder="Company Name" id="company-name" />
                     </div>
                     <div className="form-div">
                         <label htmlFor="job-title">Job Title</label>
