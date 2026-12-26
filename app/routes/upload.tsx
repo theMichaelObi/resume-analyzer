@@ -1,14 +1,37 @@
 import { useState, type FormEvent } from 'react'
 import FileUploader from '~/components/FileUploader';
 import Navbar from '~/components/Navbar'
+import { usePuterStore } from '~/lib/puter';
+import { useNavigate } from "react-router";
+import { convertPdfToImage } from '~/lib/pdf2img';
 
 const Upload = () => {
+    const { auth, isLoading, fs, ai, kv} = usePuterStore();
+    const navigate = useNavigate();
     const [isProcessing, setIsProcessing] = useState(false);
     const [statusText, setStatusText] = useState("");
     const [file, setFile] = useState<File | null>(null);
 
     const handleFileUplaod = (file: File | null) => {
         setFile(file);
+    }
+
+    const handleAnalyzer = async({companyName, jobTitle, jobDescription, file}: {companyName: string, jobTitle: string, jobDescription: string, file: File}) => {
+        setIsProcessing(true);
+        setStatusText("Uplaoding your resume...");
+
+        const uploadedFile = await fs.upload([file]);
+        if (!uploadedFile) return setStatusText("ERROR: Failed to upload your file. Please try again.");
+
+        setStatusText("Converting to image...");
+        const imageFile = await convertPdfToImage(file);
+        if (!imageFile.file) return setStatusText("ERROR: Failed to convert your file to image. Please try again.");
+
+        setStatusText("Uploading your image...");
+        const uploadedImage = await fs.upload([imageFile.file]);
+        if (!uploadedImage) return setStatusText("ERROR: Failed to upload your image. Please try again.");
+
+        setStatusText("Preparing data...");
     }
 
     const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
@@ -21,9 +44,10 @@ const Upload = () => {
         const jobTitle = formData.get("job-title") as string;
         const jobDescription = formData.get("job-description") as string;
 
-        console.log({
-            companyName, jobTitle, jobDescription, file
-        });
+        if (!file) return;
+
+        handleAnalyzer({companyName, jobTitle, jobDescription, file});
+
     }
 
   return (
