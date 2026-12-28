@@ -4,6 +4,8 @@ import Navbar from '~/components/Navbar'
 import { usePuterStore } from '~/lib/puter';
 import { useNavigate } from "react-router";
 import { convertPdfToImage } from '~/lib/pdf2img';
+import { generateUUID } from '~/lib/utils';
+import { prepareInstructions } from '~/constants/index';
 
 const Upload = () => {
     const { auth, isLoading, fs, ai, kv} = usePuterStore();
@@ -32,6 +34,32 @@ const Upload = () => {
         if (!uploadedImage) return setStatusText("ERROR: Failed to upload your image. Please try again.");
 
         setStatusText("Preparing data...");
+        const uuid = generateUUID();
+        const data = {
+            id: uuid,
+            resumePath: uploadedFile.path,
+            imagePath: uploadedImage.path,
+            companyName,
+            jobTitle,
+            jobDescription,
+            feedback: "",
+        }
+        await kv.set(`resume:${uuid}`, JSON.stringify(data));
+
+        setStatusText("Analyzing your resume...");
+
+        const feedback = await ai.feedback(
+            uploadedFile.path,
+            prepareInstructions({ jobTitle, jobDescription }),
+        );
+        if (!feedback) return setStatusText("ERROR: Failed to analyze your resume. Please try again.");
+
+        const feedbackText = typeof feedback.message.content === "string" ? feedback.message.content : feedback.message.content[0].text;
+        data.feedback = JSON.parse(feedbackText);
+        await kv.set(`resume:${uuid}`, JSON.stringify(data));
+
+        setStatusText("Analysis Complete, redirecting...");
+        console.log(data);
     }
 
     const handleSubmit = (e: FormEvent<HTMLFormElement>) => {

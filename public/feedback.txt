@@ -1,0 +1,334 @@
+Object
+companyName
+: 
+"Imprictus"
+feedback
+: 
+ATS
+: 
+score
+: 
+64
+tips
+: 
+Array(4)
+0
+: 
+{type: 'good', tip: 'The single-column layout, standard section heading…Python, Express and APIs match a full-stack role.'}
+1
+: 
+tip
+: 
+"Close the keyword gaps with the job description: PostgreSQL, relational databases, data modeling, SQL queries, REST APIs, full-stack, testing, code reviews, debugging, production issues, Agile/Scrum, security and scalability. Add only those you have actually used or practiced."
+type
+: 
+"improve"
+[[Prototype]]
+: 
+Object
+2
+: 
+tip
+: 
+"Add a phone number to the header. Its absence can leave a contact field empty in the ATS and makes it harder for a recruiter to reach you."
+type
+: 
+"improve"
+[[Prototype]]
+: 
+Object
+3
+: 
+tip
+: 
+"Use the exact target title, \"Software Engineer\", in your summary instead of \"Software Developer\". Your internship title already supports it."
+type
+: 
+"improve"
+[[Prototype]]
+: 
+Object
+length
+: 
+4
+[[Prototype]]
+: 
+Array(0)
+[[Prototype]]
+: 
+Object
+content
+: 
+score
+: 
+50
+tips
+: 
+Array(4)
+0
+: 
+explanation
+: 
+"Your internship covers APIs, authentication, payments and collaboration with designers and developers. College App Assist adds an end-to-end AI product with a web app and Chrome extension. Both are relevant to an early-career role at an AI-powered platform."
+tip
+: 
+"Relevant full-stack experience"
+type
+: 
+"good"
+[[Prototype]]
+: 
+Object
+1
+: 
+explanation
+: 
+"\"Increased application security by 5%\" is likely to raise doubts, because security is rarely measured as a single percentage. Replace it with concrete measures you implemented, such as password hashing, session or token handling, input validation or rate limiting. For the 10% rise in user activity, name the metric, timeframe and tool, for example sessions or time on page measured in an analytics product. Keep only figures you can defend in an interview."
+tip
+: 
+"Make the metrics credible"
+type
+: 
+"improve"
+[[Prototype]]
+: 
+Object
+2
+: 
+explanation
+: 
+"The job emphasizes relational databases, well-tested code, code reviews and production issue resolution, and your bullets demonstrate none of these. Where true, describe tables you designed, queries you wrote or optimized, tests you added with tools such as Jest or Pytest, pull requests you reviewed and bugs you fixed. If you lack this experience, adding PostgreSQL and tests to College App Assist would be a strong way to gain it."
+tip
+: 
+"Show database, testing and debugging work"
+type
+: 
+"improve"
+[[Prototype]]
+: 
+Object
+3
+: 
+explanation
+: 
+"\"Arctex Software\" appears to repeat the website redesign in your internship. Merge it into the experience section and use the space for College App Assist or another project. Give that project 2 to 3 bullets covering the problem it solves, the AI model or API used, the data storage, authentication and payment tools, deployment and any user numbers. It lists no database, which is a missed opportunity."
+tip
+: 
+"Remove duplication and expand projects"
+type
+: 
+"improve"
+[[Prototype]]
+: 
+Object
+length
+: 
+4
+[[Prototype]]
+: 
+Array(0)
+[[Prototype]]
+: 
+Object
+overallScore
+: 
+58
+skills
+: 
+score
+: 
+62
+tips
+: 
+Array(4)
+0
+: 
+explanation
+: 
+"JavaScript, TypeScript, React, Next.js, Node.js, Express, Python and Flask give you a good base for full-stack work, and grouping them by category helps readability."
+tip
+: 
+"Solid web development stack"
+type
+: 
+"good"
+[[Prototype]]
+: 
+Object
+1
+: 
+explanation
+: 
+"The job specifically names PostgreSQL, while you list only MySQL. If you have used PostgreSQL, add it prominently. If not, build something with it before listing it, and meanwhile highlight SQL and relational database design where accurate."
+tip
+: 
+"Address the PostgreSQL gap"
+type
+: 
+"improve"
+[[Prototype]]
+: 
+Object
+2
+: 
+explanation
+: 
+"Node.js is listed under front-end but belongs in back-end. A clearer grouping is Languages (JavaScript, TypeScript, Python, HTML, CSS, plus SQL if you are comfortable with it), Front-End, Back-End, Databases and Tools. Move Visual Studio Code to the end or remove it, as it adds little."
+tip
+: 
+"Reorganize the categories"
+type
+: 
+"improve"
+[[Prototype]]
+: 
+Object
+3
+: 
+explanation
+: 
+"Where truthful, add testing frameworks, REST API design, Agile/Scrum, CI/CD, Docker and cloud services. Testing and Agile tie directly to the job description, while the others are useful extras. Also show important skills such as TypeScript, Python and MySQL in your experience or project bullets, since they currently have no supporting example there."
+tip
+: 
+"Add engineering practices and support key skills"
+type
+: 
+"improve"
+[[Prototype]]
+: 
+Object
+length
+: 
+4
+[[Prototype]]
+: 
+Array(0)
+[[Prototype]]
+: 
+Object
+structure
+: 
+score
+: 
+72
+tips
+: 
+Array(4)
+0
+: 
+explanation
+: 
+"Clear headings, consistent date alignment, bold organization names and bullet points make the resume quick to review. One page is the right length for your experience level."
+tip
+: 
+"Clean, scannable one-page layout"
+type
+: 
+"good"
+[[Prototype]]
+: 
+Object
+1
+: 
+explanation
+: 
+"Since you have graduated, use this order: Summary, Technical Skills, Experience, Projects, Education. This puts your stack and practical work ahead of coursework."
+tip
+: 
+"Reorder sections to lead with evidence"
+type
+: 
+"improve"
+[[Prototype]]
+: 
+Object
+2
+: 
+explanation
+: 
+"The centered three-line summary is harder to read than left-aligned text. There is also a large blank area at the bottom. Use it for stronger project detail and slightly more spacing, not filler."
+tip
+: 
+"Fix summary alignment and use spare space"
+type
+: 
+"improve"
+[[Prototype]]
+: 
+Object
+3
+: 
+explanation
+: 
+"Your latest experience and project entries are from August 2024. If you have since done freelance work, open-source contributions, personal projects, certifications or other technical work, add it with dates so reviewers can see your skills are current."
+tip
+: 
+"Account for time since August 2024"
+type
+: 
+"improve"
+[[Prototype]]
+: 
+Object
+length
+: 
+4
+[[Prototype]]
+: 
+Array(0)
+[[Prototype]]
+: 
+Object
+toneAndStyle
+: 
+score
+: 
+55
+tips
+: 
+Array(4)
+0
+: 
+{type: 'good', tip: 'Mostly action-led bullets', explanation: 'Verbs such as "Spearheaded", "Collaborated", "Impl…age is generally professional and easy to follow.'}
+1
+: 
+explanation
+: 
+"Change \"API's\" to \"APIs\" and \"Tailwind.CSS\" to \"Tailwind CSS\". Replace \"their company website\" with \"the company website\". Replace \"; leading to\" with \", leading to\". Errors like these can undermine confidence in your attention to detail."
+tip
+: 
+"Fix grammar and naming errors"
+type
+: 
+"improve"
+[[Prototype]]
+: 
+Object
+2
+: 
+explanation
+: 
+"\"Creative and solution-driven\", \"various languages\", \"for a better user experience\" and \"Maintained a stable and agile work routine to increase group productivity\" say little that can be verified. Say what you built, how you built it and what changed. For example, if accurate: \"Tracked and delivered [number] features and fixes through GitHub Issues in [length]-week sprints.\""
+tip
+: 
+"Replace vague and generic phrasing"
+type
+: 
+"improve"
+[[Prototype]]
+: 
+Object
+3
+: 
+explanation
+: 
+"Keep it to two lines focused on this role. Also note that HTML and CSS are not programming languages in the usual sense. A possible version: \"Software Engineer with a B.S. in Computer Science and internship experience building full-stack features with React, Node.js and Express, including APIs for payments and account data.\" Add a clause about your interest in healthcare technology if it is genuine."
+tip
+: 
+"Tighten and target the summary"
+type
+: 
+"improve"
+[[Prototype]]
+: 
+Object
